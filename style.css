@@ -1,0 +1,106 @@
+body {
+    background-color: #0d1a26;
+    color: #e6f0ff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.game-container {
+    background-color: #1c2a38;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    position: relative;
+    max-width: 640px;
+    width: 90%;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #4cd1c0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.info-container {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+canvas {
+    background-color: #000;
+    border: 3px solid #7f8c8d;
+    border-radius: 5px;
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.controls-container {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #4cd1c0;
+    color: #1c2a38;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background-color: #3cb0a0;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.message-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(28, 42, 56, 0.95);
+    padding: 25px 50px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    z-index: 10;
+    backdrop-filter: blur(5px);
+}
+
+.message-box.hidden {
+    display: none;
+}
+
+#messageText {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #f1c40f;
+    margin: 0 0 20px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+#resetButton {
+    background-color: #e74c3c;
+    color: #e6f0ff;
+    padding: 12px 30px;
+}
+
+#resetButton:hover {
+    background-color: #c0392b;
+}
